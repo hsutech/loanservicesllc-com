@@ -47,3 +47,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=${{ github.event.repository.name }} --branch=${{ github.ref_name }} --commit-dirty=true
+
+      - name: Check public www redirects
+        if: github.ref == 'refs/heads/main'
+        run: node tests/redirect-live.mjs

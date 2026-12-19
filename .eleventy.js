@@ -1,5 +1,5 @@
 export default function(config) {
-  for(const asset of ['assets','robots.txt','_redirects','sitemap.xml']){
+  for(const asset of ['assets','robots.txt','_redirects','_worker.js','sitemap.xml']){
     config.addPassthroughCopy({['src/'+asset]:asset});
   }
   for (const family of ['dm-sans','newsreader']){

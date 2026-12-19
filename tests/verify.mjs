@@ -1,8 +1,22 @@
 import { readFileSync as read, existsSync, readdirSync, statSync } from 'node:fs';
 import { strict as assert } from 'node:assert';
 import vm from 'node:vm';
+import worker from '../dist/_worker.js';
 const pages = readdirSync('dist',{recursive:true}).filter(p=>p.endsWith('.html'));
 const domain='https://loanservicesllc.com';
+const assets = { ASSETS: { fetch: request => request } };
+for (const protocol of ['http:', 'https:']) {
+  for (const path of ['/', '/apply/?zip=02108&subid=loanservicesllc&x_clickid=A%2BB', '/blog/', '/assets/coast.css?v=4', '//example.org/']) {
+    const response = await worker.fetch(new Request(protocol+'//www.loanservicesllc.com'+path), assets);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get('location'), domain+path);
+  }
+}
+for (const origin of [domain, 'https://loanservicesllc-com.pages.dev']) {
+  const request = new Request(origin+'/blog/');
+  assert.equal(await worker.fetch(request, assets), request);
+}
+console.log('Verified www redirects, path and query preservation, and static asset forwarding.');
 for (const page of pages) {
   const html = read('dist/'+page,'utf8');
   assert.doesNotMatch(html, /zero[ -]?parallel/i, page);
