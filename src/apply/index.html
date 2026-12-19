@@ -3,19 +3,19 @@ layout: base.njk
 templateEngineOverride: njk
 kind: application
 title: Complete your personal loan request
-description: "Enter your ZIP code and review the ZeroParallel form before sharing personal information."
+description: "Enter your ZIP code and review the loan request form before sharing personal information."
 ---
 <main id="main" class="ls-apply">
   <h1 class="ls-sr">Complete your request</h1>
   <div id="ls-entry">
     {% include "entry.njk" %}
   </div>
-  <noscript><p>Enable JavaScript to load the ZeroParallel form.</p></noscript>
-  <section id="ls-provider" hidden aria-label="ZeroParallel form">
+  <noscript><p>Enable JavaScript to load the request form.</p></noscript>
+  <section id="ls-provider" hidden aria-label="Personal loan request form">
     <div id="ls-loading" role="status">Loading your form…</div>
     <div id="ls-error" role="alert" hidden>
       <h2>The form is unavailable</h2>
-      <p>We couldn’t load the ZeroParallel form. This service is intended for U.S. residents. Please try again later or <a href="/contact/">contact us</a> for help.</p>
+      <p>We couldn’t load the request form. This service is intended for U.S. residents. Please try again later or <a href="/contact/">contact us</a> for help.</p>
       <button class="ls-btn" type="button" id="ls-retry">Try again</button>
     </div>
     <div class="form-wrap"><script src="/assets/request.js"></script></div>

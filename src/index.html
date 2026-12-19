@@ -8,24 +8,29 @@ description: Explore personal loan options online and find practical guides to b
 <main id="main">
 <section class="coast-hero">
 <img class="ls-art" src="/assets/coast.webp" width="1536" height="1024" alt="" fetchpriority="high">
-<div class="ls-frame"><div class="ls-intro">
-<div class="ls-label"><span></span>Palm Beach, Florida</div>
-<h1>Personal loans,<br><em>made simple.</em></h1>
-<p>One online request to explore your options.</p>
-{% include "entry.njk" %}
-<div class="ls-hint">We share your ZIP code with ZeroParallel. <a href="/privacy-policy/">Privacy</a></div>
-<noscript><p>Enable JavaScript to use the ZeroParallel request form.</p></noscript>
-</div></div></section>
-<section class="ls-band" aria-label="About the service"><div class="ls-frame">
-<div><svg viewBox="0 0 40 40"><rect x="9" y="7" width="22" height="29" rx="3"/><rect x="15" y="4" width="10" height="6" rx="2" fill="var(--ivory)"/><path d="M14 18h12m-12 6h12m-12 6h7"/></svg><span><b>One online form</b>Start from any device.</span></div>
-<div><svg viewBox="0 0 40 40"><path d="M4 14h31M4 26h31"/><circle cx="15" cy="14" r="4.5" fill="var(--ivory)"/><circle cx="26" cy="26" r="4.5" fill="var(--ivory)"/></svg><span><b>Your choice</b>Compare any offers you receive.</span></div>
-<div><svg viewBox="0 0 40 40"><path d="m20 4 13 5v10q0 11-13 17Q7 30 7 19V9zM14 19l4 4 8-9"/></svg><span><b>No obligation</b>You decide whether to accept.</span></div>
-</div></section>
+<div class="ls-frame ls-hero-grid">
+  <div class="ls-intro">
+    <div class="ls-label"><span></span>Palm Beach, Florida</div>
+    <h1>A personal loan<br><em>for your next step.</em></h1>
+  </div>
+  <div class="ls-start">
+    {% include "entry.njk" %}
+    <noscript><p>Enable JavaScript to use the request form.</p></noscript>
+  </div>
+  <div class="ls-benefits">
+    <p>Connect with lenders through one online form. You decide whether to accept an offer.</p>
+    <ul>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>Free to request</li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5zM8.5 11.5l2.5 2.5 4.5-5"/></svg>No obligation</li>
+    </ul>
+  </div>
+</div>
+</section>
 <section class="ls-block ls-frame ls-story" id="how">
 <div class="ls-copy">
 <div class="ls-label"><span></span>How it works</div><h2>From request to decision</h2>
 <ol class="ls-steps">
-<li><h3>Start your request</h3><p>Enter your ZIP code and review the disclosures on the ZeroParallel form before you share your information.</p></li>
+<li><h3>Start your request</h3><p>Enter your ZIP code to open our partner’s form. Read the disclosures before sharing more information.</p></li>
 <li><h3>Explore your options</h3><p>Complete the form if you want to connect with a lender. A lender may ask for additional information before making an offer.</p></li>
 <li><h3>Review the terms</h3><p>If you receive an offer, read the lender’s terms and decide whether you want to continue. You can walk away.</p></li>
 </ol>
@@ -43,7 +48,7 @@ description: Explore personal loan options online and find practical guides to b
 <img class="ls-photo" loading="lazy" decoding="async" src="/assets/reading.webp" width="1200" height="800" alt="A man checking his phone by a window at home"></div>
 <div class="ls-faq">
 <details><summary>Is Loan Services LLC a lender?</summary><p>No. We provide borrower guides and connect visitors to a third-party request form. We may earn a referral fee. Only a lender can decide whether to approve a loan.</p></details>
-<details><summary>What happens when I enter my ZIP code?</summary><p>When you select Start My Request, we pass the ZIP code to ZeroParallel to open its personal loan form. Review the provider’s disclosures before entering more information.</p></details>
+<details><summary>What happens when I enter my ZIP code?</summary><p>When you select Start My Request, we send your ZIP code to the third party that operates the loan request form. Review the provider’s disclosures before entering more information.</p></details>
 <details><summary>Does a request guarantee an offer?</summary><p>No. Availability, amounts and terms depend on the lender and your location. Any estimate shown in the form is not an approval.</p></details>
 <details><summary>Where can I see rates and fees?</summary><p>Each lender sets its own terms. See our <a href="/rates-and-fees/">rates and fees page</a>. If you receive an offer, look for the annual percentage rate, fees, payment schedule and total repayment amount in the lender’s disclosures.</p></details>
 <details><summary>Can I use the form for a business loan?</summary><p>This form is for personal loan requests. Our <a href="/business-loans/">business financing guide</a> covers how to prepare a separate business request.</p></details>

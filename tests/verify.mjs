@@ -5,6 +5,8 @@ const pages = readdirSync('dist',{recursive:true}).filter(p=>p.endsWith('.html')
 const domain='https://loanservicesllc.com';
 for (const page of pages) {
   const html = read('dist/'+page,'utf8');
+  assert.doesNotMatch(html, /zero[ -]?parallel/i, page);
+  if (html.includes('data-zip')) assert(html.includes('href="/privacy-policy/#zip"'), page);
   assert(!/epcvip|\bFCS\b|engine-latest|<dialog/i.test(html),page);
   for(const selector of [/<h1[ >]/g,/<main[ >]/g,/<title>/g,/rel="canonical"/g,/src="\/assets\/coast.js"/g]){
     assert.equal((html.match(selector)||[]).length,1,page+' '+selector);
