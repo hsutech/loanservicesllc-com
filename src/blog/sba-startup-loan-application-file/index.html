@@ -1,131 +1,104 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  
-  
-  
-  
-  
-  
-  
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+---
+layout: base.njk
+kind: reading
+oldHead: |
   <link rel="stylesheet" href="/assets/site.css">
-  
-  
-  
-  
-  
-  
-  
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<title>An SBA Startup Loan Application File That Makes Sense</title>
 
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <title>An SBA Startup Loan Application File That Makes Sense</title>
 
-
-
-
-
-
-
-<style>
-.campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
-.campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
-.campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
-.campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
-.campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
-.campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
-.campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
-.campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
-.campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
-.campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
-.campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
-.campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
-@media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
-</style>
-<style>/* Article-only readability fixes; existing pages retain their styles. */header.site-header,#site-header,#masthead{position:relative!important;top:auto!important;background:#fff!important;color:#172536}.campaign-hero{padding:48px 0!important}.campaign-hero>.campaign-wrap{width:calc(100% - 48px)!important;max-width:1100px;margin:auto}.campaign-toc a{font-size:14px!important;line-height:1.6!important}.campaign-hero h1{font-size:clamp(30px,4vw,48px)!important;line-height:1.15!important;color:#172536!important}.campaign-body{font-size:18px!important;line-height:1.8!important;max-width:760px}.campaign-body p{margin:0 0 24px!important}.campaign-body h2{font-size:28px!important;line-height:1.25!important;margin:40px 0 20px!important;scroll-margin-top:24px}.campaign-toc{font-size:14px!important}.campaign-toc h2{font-size:18px!important}.campaign-hero p{font-size:17px!important}.campaign-body td,.campaign-body th{padding:12px}body.blog-post>.site-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:20px 24px!important}body.blog-post>.site-header nav,body.blog-post>.site-header .nav-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center}body.blog-post>.site-header .brand img{max-width:180px;height:auto}@media(max-width:700px){.campaign-body{font-size:17px!important}.campaign-body h2{font-size:25px!important}.campaign-toc{position:static!important}body.blog-post>.site-header nav{gap:12px;font-size:14px}}</style><meta name="description" content="Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions."><meta name="author" content="Loan Services LLC Editorial Team"><meta property="og:type" content="article"><meta property="og:title" content="An SBA Startup Loan Application File That Makes Sense"><meta property="og:description" content="Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions."><meta property="og:url" content="https://loanservicesllc.com/blog/sba-startup-loan-application-file/"><link rel="canonical" href="https://loanservicesllc.com/blog/sba-startup-loan-application-file/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"An SBA Startup Loan Application File That Makes Sense","description":"Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions.","url":"https://loanservicesllc.com/blog/sba-startup-loan-application-file/","mainEntityOfPage":"https://loanservicesllc.com/blog/sba-startup-loan-application-file/","inLanguage":"en","datePublished":"2026-10-17","dateModified":"2026-10-17","author":{"@type":"Organization","name":"Loan Services LLC Editorial Team"},"publisher":{"@type":"Organization","name":"loanservicesllc.com","url":"https://loanservicesllc.com"}}</script></head>
-<body class="blog-post">
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="Loan Services LLC home"><img src="/assets/logo.svg" alt="Loan Services LLC"></a>
-    <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services/">Services</a><a href="/about/">About</a><a href="/blog/" aria-current="page">Blog</a><a href="/contact/">Contact</a><a class="nav-cta" href="/apply/">Apply</a></nav>
-  </header>
-  <main id="main"><section class="campaign-hero"><div class="campaign-wrap"><p class="campaign-kicker"><a href="/blog/">Blog</a> · Business financing</p><h1>An SBA Startup Loan Application File That Makes Sense</h1><p>Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions.</p><p class="campaign-meta">By Loan Services LLC Editorial Team · <time datetime="2026-10-17">October 17, 2026</time></p></div></section><div class="campaign-wrap campaign-layout"><nav class="campaign-toc" aria-label="Table of contents"><h2>In this article</h2><ol><li><a href="#start-with-a-short-transaction-summary">Start with a short transaction summary</a></li><li><a href="#confirm-the-financing-category-before-gathering-everything">Confirm the financing category before gathering everything</a></li><li><a href="#make-a-use-of-funds-schedule-with-traceable-numbers">Make a use-of-funds schedule with traceable numbers</a></li><li><a href="#explain-the-revenue-model-in-ordinary-language">Explain the revenue model in ordinary language</a></li><li><a href="#reconcile-the-cash-forecast-with-the-opening-plan">Reconcile the cash forecast with the opening plan</a></li><li><a href="#present-owner-resources-without-double-counting">Present owner resources without double counting</a></li><li><a href="#build-a-document-index-and-a-secure-handoff">Build a document index and a secure handoff</a></li><li><a href="#keep-lender-conditions-separate-from-your-assumptions">Keep lender conditions separate from your assumptions</a></li><li><a href="#use-forum-questions-to-audit-the-file">Use forum questions to audit the file</a></li></ol></nav><article class="campaign-body"><p>A useful SBA startup loan file tells one consistent story: what the business will do, how much it needs, where the money will go and how repayment could be supported. A large folder does not help if its budget, forecast and business description contradict each other. Preparation should make the proposal easier to evaluate, not merely make it look complete.</p>
+  <style>
+  .campaign-hero{padding:clamp(2rem,5vw,4.5rem) 1.5rem;background:#f3f5f7;color:#182b39}
+  .campaign-wrap{max-width:1120px;margin:auto}.campaign-hero h1{max-width:850px;font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:.5rem 0 1rem}
+  .campaign-kicker{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.campaign-meta{color:#536270}
+  .campaign-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(1.5rem,4vw,4rem);padding:2.5rem 1.5rem 5rem;align-items:start}
+  .campaign-layout>*{min-width:0}.campaign-toc{position:sticky;top:1rem;border-left:2px solid #cbd4dc;padding-left:1rem}
+  .campaign-toc h2{font-size:1rem;margin:0 0 .75rem}.campaign-toc ol{padding-left:1.2rem;margin:0}.campaign-toc li{margin:.55rem 0;font-size:.9rem}
+  .campaign-body{font-size:1.05rem;line-height:1.75;color:#253340}.campaign-body>p{margin:0 0 1.35rem}.campaign-body h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:2.5rem 0 1rem}
+  .campaign-body h3{font-size:1.2rem;line-height:1.3;margin:1.8rem 0 .55rem}.campaign-body a{text-decoration:underline;text-underline-offset:2px}
+  .campaign-body ul{margin:0 0 1.35rem;padding-left:1.5rem}.campaign-table{overflow-x:auto;margin:1.5rem 0 2rem;border:1px solid #d5dde3;border-radius:6px}
+  .campaign-table table{width:100%;border-collapse:collapse;min-width:600px}.campaign-table th,.campaign-table td{padding:.75rem .9rem;border-bottom:1px solid #d5dde3;text-align:left;vertical-align:top}
+  .campaign-table th{background:#e9eef2;color:#182b39}.campaign-table tr:last-child td{border-bottom:0}
+  .campaign-feature{margin:0 0 1.5rem;overflow:hidden;border-radius:6px}.campaign-feature img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  @media(max-width:800px){.campaign-layout{grid-template-columns:1fr}.campaign-toc{position:static}}
+  </style>
+  <style>/* Article-only readability fixes; existing pages retain their styles. */header.site-header,#site-header,#masthead{position:relative!important;top:auto!important;background:#fff!important;color:#172536}.campaign-hero{padding:48px 0!important}.campaign-hero>.campaign-wrap{width:calc(100% - 48px)!important;max-width:1100px;margin:auto}.campaign-toc a{font-size:14px!important;line-height:1.6!important}.campaign-hero h1{font-size:clamp(30px,4vw,48px)!important;line-height:1.15!important;color:#172536!important}.campaign-body{font-size:18px!important;line-height:1.8!important;max-width:760px}.campaign-body p{margin:0 0 24px!important}.campaign-body h2{font-size:28px!important;line-height:1.25!important;margin:40px 0 20px!important;scroll-margin-top:24px}.campaign-toc{font-size:14px!important}.campaign-toc h2{font-size:18px!important}.campaign-hero p{font-size:17px!important}.campaign-body td,.campaign-body th{padding:12px}body.blog-post>.site-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:20px 24px!important}body.blog-post>.site-header nav,body.blog-post>.site-header .nav-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center}body.blog-post>.site-header .brand img{max-width:180px;height:auto}@media(max-width:700px){.campaign-body{font-size:17px!important}.campaign-body h2{font-size:25px!important}.campaign-toc{position:static!important}body.blog-post>.site-header nav{gap:12px;font-size:14px}}</style><meta name="description" content="Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions."><meta name="author" content="Loan Services LLC Editorial Team"><meta property="og:type" content="article"><meta property="og:title" content="An SBA Startup Loan Application File That Makes Sense"><meta property="og:description" content="Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions."><meta property="og:url" content="https://loanservicesllc.com/blog/sba-startup-loan-application-file/"><link rel="canonical" href="https://loanservicesllc.com/blog/sba-startup-loan-application-file/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"An SBA Startup Loan Application File That Makes Sense","description":"Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions.","url":"https://loanservicesllc.com/blog/sba-startup-loan-application-file/","mainEntityOfPage":"https://loanservicesllc.com/blog/sba-startup-loan-application-file/","inLanguage":"en","datePublished":"2026-10-17","dateModified":"2026-10-17","author":{"@type":"Organization","name":"Loan Services LLC Editorial Team"},"publisher":{"@type":"Organization","name":"loanservicesllc.com","url":"https://loanservicesllc.com"}}</script>
+---
+<main id="main"><section class="campaign-hero"><div class="campaign-wrap"><p class="campaign-kicker"><a href="/blog/">Blog</a> · Business financing</p><h1>An SBA Startup Loan Application File That Makes Sense</h1><p>Build a consistent SBA startup loan file with a use-of-funds schedule, financial assumptions and a clear record of unresolved questions.</p><p class="campaign-meta">By Loan Services LLC Editorial Team · <time datetime="2026-10-17">October 17, 2026</time></p></div></section><div class="campaign-wrap campaign-layout"><nav class="campaign-toc" aria-label="Table of contents"><h2>In this article</h2><ol><li><a href="#start-with-a-short-transaction-summary">Start with a short transaction summary</a></li><li><a href="#confirm-the-financing-category-before-gathering-everything">Confirm the financing category before gathering everything</a></li><li><a href="#make-a-use-of-funds-schedule-with-traceable-numbers">Make a use-of-funds schedule with traceable numbers</a></li><li><a href="#explain-the-revenue-model-in-ordinary-language">Explain the revenue model in ordinary language</a></li><li><a href="#reconcile-the-cash-forecast-with-the-opening-plan">Reconcile the cash forecast with the opening plan</a></li><li><a href="#present-owner-resources-without-double-counting">Present owner resources without double counting</a></li><li><a href="#build-a-document-index-and-a-secure-handoff">Build a document index and a secure handoff</a></li><li><a href="#keep-lender-conditions-separate-from-your-assumptions">Keep lender conditions separate from your assumptions</a></li><li><a href="#use-forum-questions-to-audit-the-file">Use forum questions to audit the file</a></li></ol></nav><article class="campaign-body"><p>A useful SBA startup loan file tells one consistent story: what the business will do, how much it needs, where the money will go and how repayment could be supported. A large folder does not help if its budget, forecast and business description contradict each other. Preparation should make the proposal easier to evaluate, not merely make it look complete.</p>
 <p>The following is an editorial preparation framework for US business owners, not a universal SBA document checklist. Your lender determines the records and forms required for the proposed transaction. No template guarantees approval, and sensitive information should be submitted only through the recipient&#39;s verified process.</p>
 <h2 id="start-with-a-short-transaction-summary">Start with a short transaction summary</h2>
 <p>Create a cover sheet that an unfamiliar reviewer can understand without opening ten attachments. Identify the business activity, operating location, current stage, requested amount and proposed use. Explain whether this is a new opening, an expansion of a young operation or another transaction. Those descriptions lead to different questions.</p>
@@ -163,17 +136,3 @@
 <p>A <a href="https://www.reddit.com/r/loansforsmallbusiness/comments/1usches/sba_loan_for_a_new_business_is_it_even_possible/">startup SBA loan discussion</a> can help founders recognize uncertainties they have not yet addressed. The linked accounts are not independently verified underwriting evidence. They should generate questions, not replace the lender&#39;s current instructions.</p>
 <p>Before submitting, read the cover sheet, budget and forecast together. Confirm that the business stage, requested amount and opening date agree. List any unresolved matters explicitly. A coherent application does not remove credit risk, but it lets the real questions be evaluated without avoidable confusion about what the business is asking to finance.</p>
 </article></div></main>
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div>
-        <img class="footer-logo" src="/assets/logo-reverse.svg" alt="Loan Services LLC">
-        <p>Loan guidance for Palm Beach borrowers who want a clear path before applying.</p>
-      </div>
-      <div><h2>Services</h2><ul><li><a href="/auto-car-loans/">Auto Car Loans</a></li><li><a href="/personal-loans/">Personal Loans</a></li><li><a href="/business-loans/">Business Loans</a></li><li><a href="/property-loans/">Property Loans</a></li><li><a href="/education-loans/">Education Loans</a></li><li><a href="/wedding-loans/">Wedding Loans</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/apply/">Apply</a></li></ul></div>
-      <div><h2>Contact</h2><ul><li>West Palm Beach, FL</li><li><a href="mailto:loanserviceslmr@gmail.com">loanserviceslmr@gmail.com</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-of-service/">Terms of Service</a></li></ul></div>
-    </div>
-    <div class="footer-bottom"><span>© 2026 Loan Services LLC. All rights reserved.</span></div>
-  </footer>
-</body>
-</html>

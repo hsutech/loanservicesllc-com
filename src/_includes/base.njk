@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#fcf8ee">
+{% if oldHead %}{{ oldHead | safe }}{% else %}
+<title>{{ title | escape }} | Loan Services LLC</title>
+<meta name="description" content="{{ description | escape }}">
+<link rel="canonical" href="https://loanservicesllc.com{{ page.url }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Loan Services LLC","url":"https://loanservicesllc.com/","email":"hello@loanservicesllc.com","address":{"@type":"PostalAddress","addressLocality":"Palm Beach","addressRegion":"FL"}}</script>
+{% endif %}
+<link rel="icon" href="/assets/sun.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/coast.css">
+<script src="/assets/coast.js" defer></script>
+</head>
+{% set arrow %}<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>{% endset %}
+{% set brand %}<a class="ls-brand" href="/"><img src="/assets/sun.svg" alt="" width="47" height="47"><span>Loan Services <small>LLC</small></span></a>{% endset %}
+<body class="coast {{ kind }}">
+<a href="#main" class="ls-skip">Skip to content</a>
+<header class="ls-head">
+ <div class="ls-frame">
+ {{ brand | safe }}
+ <nav id="ls-nav" aria-label="Main">
+ <a href="/#how">How it works</a><a href="/services/">Loan types</a><a href="/blog/">Guides</a><a href="/about/">About us</a><a href="/#faq">FAQ</a>
+ </nav>
+ {% if kind != "application" %}<a class="ls-btn ls-top" href="{% if kind == 'landing' %}#ls-zip{% else %}/#ls-zip{% endif %}">Get started {{ arrow | safe }}</a>{% endif %}
+ <button id="ls-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="ls-nav"><span></span><span></span></button>
+ </div>
+</header>
+{{ content | safe }}
+{% if kind == "reading" or kind == "guide" or kind == "library" %}
+<section class="ls-next">
+  <div class="ls-frame">
+    <div><div class="ls-label"><span></span>Personal loans</div>
+    <h2>Looking for a personal loan?</h2>
+    <p>Start with your ZIP code to open the ZeroParallel form. <a href="/privacy-policy/">Privacy policy</a></p></div>
+    {% include "entry.njk" %}
+  </div>
+</section>
+{% endif %}
+<footer class="ls-foot">
+<div class="ls-frame">
+  <div class="ls-links">{{ brand | safe }}<a href="/services/">Loan types</a><a href="/blog/">Guides</a><a href="/about/">About us</a><a href="/contact/">Contact</a></div>
+  <nav aria-label="Policies and disclosures" class="ls-legal-links">
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/terms-of-service/">Terms of Use</a>
+    <a href="/disclaimer/">Disclaimer</a>
+    <a href="/e-consent/">E-Consent</a>
+    <a href="/rates-and-fees/">Rates &amp; Fees</a>
+    <a href="/lending-policy/">Lending Policy</a>
+  </nav>
+  {% include "disclosures.njk" %}
+  <div class="ls-end"><span>© 2026 Loan Services LLC. All rights reserved.</span><a href="#main">Back to top ↑</a></div>
+</div>
+</footer>
+</body></html>
